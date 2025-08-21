@@ -50,6 +50,7 @@ frequency_table
 ## Creating a scatter plot with the `geom_jitter`
 
 ```
+library(ggplot2)
 ggplot(GSS2021, aes(x = age, y = abany)) +
     geom_jitter(width = 0.02, height=0.02) +
     labs(x = "Age", y = "Supporting Abortion for Any Reason (1=Support)")
