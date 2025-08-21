@@ -2,6 +2,8 @@
 
 We will use GSS 2021 dataset: [shared drive](https://drive.google.com/open?id=1Y2bzJKcOvz2FkDjsWJj26MEJYJM_wzI-&usp=drive_fs). 
 
+I will use posit.cloud, but you can use any R environment you prefer. 
+
 Install the package: 
 
 ```
