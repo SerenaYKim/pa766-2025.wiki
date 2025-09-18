@@ -7,3 +7,7 @@
 ### 03 [Ordered Logistic Regression](https://github.com/SerenaYKim/pa766-2025/wiki/03)
 
 ### 04 [Multinomial Logistic Regression](https://github.com/SerenaYKim/pa766-2025/wiki/04)
+
+### 05 [Diff-in-Diff](https://github.com/SerenaYKim/pa766-2025/wiki/05)
+
+### 0X [Data Management]()
