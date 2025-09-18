@@ -10,4 +10,4 @@
 
 ### 05 [Diff-in-Diff](https://github.com/SerenaYKim/pa766-2025/wiki/05)
 
-### 0X [Data Management]()
+### 0X [Data Management](https://github.com/SerenaYKim/pa766-2025/wiki/0X)
