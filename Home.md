@@ -10,4 +10,6 @@
 
 ### 05 [Diff-in-Diff](https://github.com/SerenaYKim/pa766-2025/wiki/05)
 
+### 06 [Count Models](https://github.com/SerenaYKim/pa766-2025/wiki/06)
+
 ### 0X [Data Management](https://github.com/SerenaYKim/pa766-2025/wiki/0X)
